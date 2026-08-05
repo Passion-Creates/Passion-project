@@ -1,0 +1,53 @@
+body {
+background-color: royalblue;
+color: goldenrod;
+text-align: center;
+}
+
+header {
+background-color: goldenrod;
+color: royalblue;
+text-align: center;
+}
+
+main {
+background-color: mediumpurple;
+color: orange;
+text-align: center;
+}
+
+footer {
+background-color: orange;
+color: royalblue;
+text-align: center;
+}
+
+h1 {
+background-color: royalblue;
+color: goldenrod;
+text-align: center;
+}
+
+h2 {
+background-color: goldenrod;
+color: royalblue;
+text-align: center;
+}
+
+h3 {
+background-color: orange;
+color: mediumpurple;
+text-align: center;
+}
+
+p {
+background-color: mediumpurple;
+color: goldenrod;
+text-align: center;
+}
+
+a {
+background-color: royalblue;
+color: goldenrod;
+text-align: center;
+}
